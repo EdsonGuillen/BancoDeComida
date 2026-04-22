@@ -10,4 +10,7 @@ if ($_SESSION['role_id'] != 2) die("Acceso denegado. Esta vista es solo para el 
         <a href="registrar_donacion.php" class="btn btn-success mt-3">Registrar Donación</a>
 <a href="ver_donaciones.php" class="btn btn-primary mt-3">Ver Tabla de Donaciones</a>
     </div>
+    <a href="inventario.php" class="btn btn-success">
+    📦 Ver Inventario
+</a>
 </div>
