@@ -247,6 +247,16 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-
       </div>
       <div class="mod-arrow">→</div>
     </a>
+    
+    <!-- HISTORIAL DE DISTRIBUCIONES -->
+<a href="historial_distribuciones.php" class="mod-card" style="--accent:#6b4c94">
+  <div class="mod-icon" style="background:#f3eeff;">🗂️</div>
+  <div class="mod-body">
+    <div class="mod-name">Historial de distribuciones</div>
+    <div class="mod-desc">Consulta todas las distribuciones pasadas con detalle completo por beneficiario y producto.</div>
+  </div>
+  <div class="mod-arrow">→</div>
+</a>
 
     <!-- REGISTRAR DONACIÓN -->
     <a href="registrar_donacion.php" class="mod-card mod-donaciones">
