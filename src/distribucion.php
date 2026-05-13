@@ -75,9 +75,9 @@ function generarAsignacion($pdo) {
 
         foreach ($elegibles_list as $idx => $b) {
             if ($idx === count($elegibles_list) - 1) {
-                $cantidad = round($stock - $suma_asignada, 2);
+                $cantidad = round($stock - $suma_asignada);
             } else {
-                $cantidad = round($por_persona * $b['num_personas'], 2);
+                $cantidad = round($por_persona * $b['num_personas']);
             }
             if ($cantidad <= 0) continue;
             $asignacion[$b['id']][$prod['id']] = $cantidad;
@@ -203,7 +203,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && ($_POST['accion'] ?? '') === 'confi
     }
 
     // Marcar agotados sin eliminar (FK)
-    $pdo->exec("UPDATE inventario SET cantidad = 0 WHERE cantidad <= 0");
+$pdo->exec("UPDATE inventario SET cantidad = 0 WHERE cantidad <= 0");
+
+// Recalcular alertas de stock después del descuento
+$pdo->exec("UPDATE inventario SET alerta_activa = CASE
+    WHEN cantidad <= stock_minimo THEN 1
+    ELSE 0
+END");
 
     $_SESSION['dist_ok'] = [
         'id'            => $dist_id,

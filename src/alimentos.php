@@ -278,6 +278,15 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-
       <div class="mod-arrow">→</div>
     </a>
 
+    <a href="entregas.php" class="mod-card" style="--accent:#b86a00">
+  <div class="mod-icon" style="background:#fff3e0;">🚚</div>
+  <div class="mod-body">
+    <div class="mod-name">Registrar entrega</div>
+    <div class="mod-desc">Registra entregas a beneficiarios y consulta el historial completo.</div>
+  </div>
+  <div class="mod-arrow">→</div>
+</a>
+
   </div>
 
   <!-- INFO ÚLTIMA DISTRIBUCIÓN -->
